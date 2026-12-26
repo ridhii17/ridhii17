@@ -1,45 +1,62 @@
-# Hi there, I'm Ridhi! 👋
+# Hi, I'm Ridhi Puri! 👋
 
-Welcome to my GitHub profile. I’m passionate about building fun, useful, and creative projects with code. Here’s a little about me:
+### C++ Developer | MERN Stack Developer | Open Source Enthusiast
 
----
+I'm a developer passionate about building practical applications, solving problems through code, and exploring open-source software.
 
-## 👩‍💻 About Me
+Currently improving my development skills and preparing to contribute to real-world open-source projects.
 
-- 🌱 **Currently learning:** AI, game development, and advanced web technologies.
-- 💻 **Profession:** Enthusiastic developer, lifelong learner, and lover of all things tech.
-- ⚡ **Bio:** I enjoy solving problems with code and turning ideas into interactive digital experiences.
+### 👩‍💻 About Me
 
----
+- 💻 Intermediate in C++ and Data Structures & Algorithms.
+- 🌐 Familiar with the MERN stack.
+- 🌱 Exploring open-source development and software engineering.
+- 🚀 Interested in building useful and scalable applications.
+- 🤝 Open to collaboration and open-source contributions.
 
-## 🛠️ Top Skills & Technologies
+### 🛠️ Tech Stack
 
-- **Languages:** JavaScript, Python, HTML, CSS
-- **Frameworks/Libraries:** React, Node.js
-- **Tools:** Git, VS Code, Figma
+**Languages**
+- C++
+- JavaScript
+- Python
+- HTML
+- CSS
 
----
+**Frontend**
+- React.js
+- HTML5
+- CSS3
+- JavaScript
 
-## 🚀 Featured Projects
+**Backend**
+- Node.js
+- Express.js
+- MongoDB
 
-- [To-Do List](https://github.com/ridhii17/To-Do-List): A simple and intuitive web app to manage daily tasks.
-- [Portfolio](https://github.com/ridhii17/Portfolio): My personal web portfolio showcasing my skills and projects.
-- [AI Image Generator](https://github.com/ridhii17/AI---Image---Generator): Generate stunning images using the power of AI.
-- [3D Cube Game](https://github.com/ridhii17/3D-Cube-Game): A fun 3D game project exploring graphics programming.
+**Tools**
+- Git
+- GitHub
+- VS Code
 
----
+### 🚀 Featured Projects
 
-## 🏆 Achievements
+Explore some of my development projects:
 
-- 🚩 Always exploring new tech and sharing open-source projects with the community.
-- 🥇 Continuous contributions to personal and collaborative projects.
+- 🎮 3D Cube Game – Interactive 3D puzzle game.
+- 🤖 AI Image Generator – AI-powered image generation application.
+- 🌐 Portfolio – Personal developer portfolio.
+- 💻 DSA Prep – Data Structures and Algorithms practice.
 
----
+### 🎯 Current Goals
 
-## 🤝 Let’s Collaborate!
+- Strengthen my C++ and problem-solving skills.
+- Improve my understanding of software architecture.
+- Contribute to real-world open-source projects.
+- Participate in Google Summer of Code (GSoC) 2027.
 
-Open to collaborating on exciting projects, learning opportunities, and hackathons. Feel free to open an issue or pull request, or connect with me through my social links!
+### 🤝 Let's Connect
 
----
+I'm always interested in learning, building, and collaborating with other developers.
 
-_Thanks for stopping by! ⭐️ If you like my work, consider following or reaching out!_
+⭐ Thanks for visiting my profile!
